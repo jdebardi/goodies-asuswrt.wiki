@@ -40,11 +40,11 @@ We need rrdtool for graphing. wget is for retrieving the tarball from github.
 ```
 Once safe to proceed, run the following if you have a **ARM router**
 
-* `wget --no-check-certificate -O - https://github.com/kvic-z/goodies-asuswrt/blob/master/ntpd_stats-arm-R3-1.tar.gz?raw=true | tar -C / -xzf -`
+* `wget --no-check-certificate -O - https://github.com/jdebardi/goodies-asuswrt/blob/master/ntpd_stats-arm-R3-1.tar.gz?raw=true | tar -C / -xzf -`
 
 _**OR**_ run the following if you have a **MIPS router**
 
-* `wget --no-check-certificate -O - https://github.com/kvic-z/goodies-asuswrt/blob/master/ntpd_stats-mips-R2.tar.gz?raw=true | tar -C / -xzf -`
+* `wget --no-check-certificate -O - https://github.com/jdebardi/goodies-asuswrt/blob/master/ntpd_stats-mips-R2.tar.gz?raw=true | tar -C / -xzf -`
 
 **Step 4:** Run the following command to manually start ntpd as litmus test
 
@@ -84,11 +84,11 @@ You may want to reboot now to confirm changes stay.
 
 ### Tune your NTP Daemon Config
 
-Check the "server" entries in /jffs/etc/ntp.conf. You may want to replace those ip addresses with time servers near you. Preferrably put some stratum 1 servers there.
+Check the "server" entries in /jffs/etc/ntp.conf. You may want to replace those ip addresses with time servers near you. Preferably put some stratum 1 servers there.
 
 ### If you have a USB GPS dongle... ###
 
-You may want to install gpsd from Entware-ng, and get ntpd_SHM.tar.gz from [kvic-z/goodies-asuswrt](https://github.com/kvic-z/goodies-asuswrt). This tarball contains a version of ntpd which has SHM driver compiled in. Note that this binary is for ARM only at the moment.
+You may want to install gpsd from Entware-ng, and get ntpd_SHM.tar.gz from [jdebardi/goodies-asuswrt](https://github.com/jdebardi/goodies-asuswrt). This tarball contains a version of ntpd which has SHM driver compiled in. Note that this binary is for ARM only at the moment.
 
 For more detail on how to get GPS work, go to this [post](http://www.snbforums.com/threads/ntp-daemon-for-asuswrt-merlin.28041/page-3#post-228276).
 
